@@ -2,26 +2,26 @@
 class Breeze < Formula
   desc "Send files over the local network from the terminal"
   homepage "https://breezeit.app"
-  version "0.2.0"
+  version "0.2.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/breezeit-app/homebrew-breeze/releases/download/cli-v0.2.0/breeze-macos-aarch64.tar.gz"
-      sha256 "282104284ae0119e82129348e2ce2668cf5a07d9916bfe0ddef8200525ae33eb"
+      url "https://github.com/breezeit-app/homebrew-breeze/releases/download/cli-v0.2.1/breeze-macos-aarch64.tar.gz"
+      sha256 "393e1969e5619b40f2a38e684054aaf9385c4ad3a100f4564aa98d8214402812"
     end
     on_intel do
-      url "https://github.com/breezeit-app/homebrew-breeze/releases/download/cli-v0.2.0/breeze-macos-x86_64.tar.gz"
-      sha256 "a9b0b8859c462f6ab70157f556b87deabbbd6c95edbe01ce0b543ea18d90dd06"
+      url "https://github.com/breezeit-app/homebrew-breeze/releases/download/cli-v0.2.1/breeze-macos-x86_64.tar.gz"
+      sha256 "8495bd5085f197cb5365cb9be3ed833e6c02af7b047ac55629f8bc5cce323bf6"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/breezeit-app/homebrew-breeze/releases/download/cli-v0.2.0/breeze-linux-aarch64.tar.gz"
-      sha256 "e57c13f831991a141bb2b54d576b40094bfd214ee26e0fa9e5595b93fbb90da8"
+      url "https://github.com/breezeit-app/homebrew-breeze/releases/download/cli-v0.2.1/breeze-linux-aarch64.tar.gz"
+      sha256 "252b095c0283202ce83be22c812d2ea451e3f2ab44d6108d283b2d75cbbaded1"
     end
     on_intel do
-      url "https://github.com/breezeit-app/homebrew-breeze/releases/download/cli-v0.2.0/breeze-linux-x86_64.tar.gz"
-      sha256 "a895e263c933d827fce1dd12c54460b7b2e090b6700728e6e621e3b86dec551d"
+      url "https://github.com/breezeit-app/homebrew-breeze/releases/download/cli-v0.2.1/breeze-linux-x86_64.tar.gz"
+      sha256 "50e59b472bf147b7fc9fbd4f3ccada21e01518a44f9a6888a75b64cae83e7610"
     end
   end
   def install
